@@ -20,15 +20,15 @@ Status: On Time
 TODO:
 
 1. Framework for player movement
-    - Basic Movement
+    - Basic Movement (Done)
     - basic collision with obstacles, other players maybe (NikitaVr)
     - special abilities like rolling?
-    - Proper Multi player Sync
+    - Proper Multi player Sync (Done)
 2. Framework For Shooting
     - Shooting Framework to create shooting configs easily
     - Basic Health System
     - Weapon pickup/drop system
-    - Multiplayer sync
+    - Multiplayer sync (Done)
 3. Other Stuff (some might not happen, its ok)
     - Respawn System
     - Score GUI

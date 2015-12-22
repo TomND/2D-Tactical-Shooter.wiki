@@ -21,7 +21,7 @@ TODO:
 
 1. Framework for player movement
     - Basic Movement
-    - basic collision with obstacles, other players maybe
+    - basic collision with obstacles, other players maybe (NikitaVr)
     - special abilities like rolling?
     - Proper Multi player Sync
 2. Framework For Shooting

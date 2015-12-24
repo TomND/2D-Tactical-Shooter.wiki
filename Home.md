@@ -21,11 +21,11 @@ TODO:
 
 1. Framework for player movement
     - Basic Movement (Done)
-    - basic collision with obstacles, other players maybe (NikitaVr)
+    - basic collision with obstacles, other players maybe (NikitaVr) (Done)
     - special abilities like rolling?
     - Proper Multi player Sync (Done)
 2. Framework For Shooting
-    - Shooting Framework to create shooting configs easily
+    - Shooting Framework to create shooting configs easily (NikitaVr)
     - Basic Health System
     - Weapon pickup/drop system
     - Multiplayer sync (Done)

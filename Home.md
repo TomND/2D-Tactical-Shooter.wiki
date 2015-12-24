@@ -21,7 +21,6 @@ TODO:
 
 1. Framework for player movement
     - Basic Movement (Done)
-          - Change movement from using position changes to velocity (NikitaVr)
     - basic collision with obstacles, other players maybe (NikitaVr)
     - special abilities like rolling?
     - Proper Multi player Sync (Done)

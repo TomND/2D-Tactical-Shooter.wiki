@@ -26,10 +26,10 @@ TODO:
     - Proper Multi player Sync (Done)
 2. Framework For Shooting
     - Shooting Framework to create shooting configs easily (NikitaVr)
-    - Basic Health System
+    - Basic Health System (Thomas)
     - Weapon pickup/drop system
     - Multiplayer sync (Done)
-3. Other Stuff (some might not happen, its ok)
+3. Other Stuff (some might not happen, its ok) (Thomas, all of it)
     - Respawn System
     - Score GUI
     - Timer GUI
@@ -47,7 +47,7 @@ TODO:
 2. Advanced sound and sight
     - Fog of war implementation
     - Sound detection implementation
-3. Destructable environments
+3. Destructable environments (Thomas, Prototype done)
 
 4. GRAPHICS
 

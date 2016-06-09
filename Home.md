@@ -13,7 +13,7 @@ How to work with the Wiki:
 #ROADMAP:
 
 
-#Stage 1: ETA Christmas Break
+#Stage 1: 
 
 Status: On Time
 
@@ -39,7 +39,7 @@ TODO:
     - if someone can make 2D art, do it please.
 
 
-#Stage 2: During Second Semester of School
+#Stage 2:
 
 1. Gamemodes
     - Framework for making gamemodes
@@ -51,6 +51,6 @@ TODO:
 
 4. GRAPHICS
 
-#Stage 3: Summer
+#Stage 3: 
 
 1. TO BE FIGURED OUT
